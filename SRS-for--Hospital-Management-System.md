@@ -1,108 +1,107 @@
-## 1. Introduction
+_## 1. Introduction_
+
+### _1.1 Purpose_
+
+_This document describes the software requirements for the Hospital Management System (HMS), a stand-alone program designed to efficiently manage hospital operations including medical record processing, patient registration, doctor and appointment scheduling, and emergency care services._
+
+### _1.2 Document Conventions_
+
+_Bold font is used to highlight important information._
+_Features are listed with bullet points (-)._
+_Numbering follows IEEE SRS format (e.g., 2.1, 2.2)._
+_Technical terms are used consistently._
+
+### _1.3 Intended Audience and Reading Suggestions_
+
+_**Developers:** for system design and planning._
+
+_**Project Managers:** to monitor progress._
+_Testers: to design test cases._
+_End Users: such as doctors and patients._
+_Documentation Authors: to write manuals._
+
+_Start with Sections 1 & 2 for context, then review the rest._
+
+### _1.4 Product Scope_
+
+_Automates hospital tasks (appointments, records, emergencies, data tracking)_
+_Improves communication, reduces human error_
+_Designed for both web and mobile platforms_
+
+### _1.5 References_
+
+_IEEE Std 830-1998: Link_
+_OpenMRS: Link_
+_MySQL: Link_
+_Google Wallet API: Link_
+_Dropbox for Developers: Link_
+
+_## 2. Overall Description_
 
 
-## 1.1 Purpose
+_## 2.1 Product Perspective_
 
-This document describes the software requirements for the Hospital Management System (HMS), a stand-alone program designed to efficiently manage hospital operations including medical record processing, patient registration, doctor and appointment scheduling, and emergency care services.
+_HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory._
 
-## 1.2 Document Conventions
+_## 2.2 Product Functions_
 
-Bold font is used to highlight important information.
-Features are listed with bullet points (-).
-Numbering follows IEEE SRS format (e.g., 2.1, 2.2).
-Technical terms are used consistently.
+_Register_
 
-## 1.3 Intended Audience and Reading Suggestions
+_Login_
 
-**Developers:** for system design and planning.
+_Doctor Scheduling and Management_
 
-**Project Managers:** to monitor progress.
-Testers: to design test cases.
-End Users: such as doctors and patients.
-Documentation Authors: to write manuals.
+_Appointment Booking_
 
-Start with Sections 1 & 2 for context, then review the rest.
+_Medical Records Management_
 
-## 1.4 Product Scope
+_Room and Bed Allocation_
 
-Automates hospital tasks (appointments, records, emergencies, data tracking)
-Improves communication, reduces human error
-Designed for both web and mobile platforms
+_Emergency Care Handling_
 
-## 1.5 References
+_Feedback and Complaint Management_
 
-IEEE Std 830-1998: Link
-OpenMRS: Link
-MySQL: Link
-Google Wallet API: Link
-Dropbox for Developers: Link
+_Filtered Searching_
 
-## 2. Overall Description
+_Health History and Report Access_
 
+_## 2.3 User Classes and Characteristics_
 
-## 2.1 Product Perspective
+_**Doctors:** moderate technical skills, manage appointments and records_
 
-HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory.
+_**Patients:** basic users, book and view appointments_
 
-## 2.2 Product Functions
+_## 2.4 Operating Environment_
 
-Register
+_**Hardware:** Core i5, 8GB RAM+, mobile support_
 
-Login
+_**OS:** Windows 10/11, Android, iOS_
 
-Doctor Scheduling and Management
+_**Browsers:** Chrome, Firefox, Edge_
 
-Appointment Booking
+_**Database:** MySQL_
 
-Medical Records Management
+_## 2.5 Design and Implementation Constraints_
 
-Room and Bed Allocation
+_Real-time database access_
 
-Emergency Care Handling
+_Simultaneous multi-user access may slow updates_
 
-Feedback and Complaint Management
+_## 2.6 User Documentation_
 
-Filtered Searching
+_User Manual_
 
-Health History and Report Access
+_Quick Start Guide_
 
-## 2.3 User Classes and Characteristics
+_Online Help System_
 
-**Doctors:** moderate technical skills, manage appointments and records
+_## 2.7 Assumptions and Dependencies_
 
-**Patients:** basic users, book and view appointments
+_Stable internet connection_
 
-## 2.4 Operating Environment
+_Reliable SQL/database functionality_
 
-**Hardware:** Core i5, 8GB RAM+, mobile support
-
-**OS:** Windows 10/11, Android, iOS
-
-**Browsers:** Chrome, Firefox, Edge
-
-**Database:** MySQL
-
-## 2.5 Design and Implementation Constraints
-
-Real-time database access
-
-Simultaneous multi-user access may slow updates
-
-## 2.6 User Documentation
-
-User Manual
-
-Quick Start Guide
-
-Online Help System
-
-## 2.7 Assumptions and Dependencies
-
-Stable internet connection
-
-Reliable SQL/database functionality
-
-Regulatory changes may affect compliance
+_Regulatory changes may affect compliance_
 
 ## 3. External Interface Requirements
 
@@ -167,125 +166,125 @@ _If it is extended to online use, the use of secure communication ( HTTPS and en
 _will be recommended in data protection perspective (no browser-specific dependencies — the_
 _system is tested on common browsers such as Chrome and Firefox._
 
-## 4. System Features
-This chapter provides an overview of the core functionalities of the hospital management system, which are detailed here. Within every healthcare industry section, a unique feature is described as improving physician and patient productivity. Regarding system setup, administrator status is not required for intuitive user interaction. The features smoothly allow users to experience doing hospital-related tasks, starting from registering to accessing health reports. [1][2]
+_## 4. System Features_
+_This chapter provides an overview of the core functionalities of the hospital management system, which are detailed here. Within every healthcare industry section, a unique feature is described as improving physician and patient productivity. Regarding system setup, administrator status is not required for intuitive user interaction. The features smoothly allow users to experience doing hospital-related tasks, starting from registering to accessing health reports. [1][2]_
 
-## 4.1 Register
-**Description:** New users (patients and doctors) may create accounts.
+_## 4.1 Register_
+_**Description:** New users (patients and doctors) may create accounts._
 
-**Functional Requirements:**
-* Name, email, phone, as well as password, enable user registration.
-* Email verification or password verification activates accounts.
-* At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient.
-* There is a unique identifier for each account that exists.
+_**Functional Requirements:**_
+_* Name, email, phone, as well as password, enable user registration._
+_* Email verification or password verification activates accounts._
+_* At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient._
+_* There is a unique identifier for each account that exists._
 
-## 4.2 Login
-**Description:** Current users can access their accounts securely.
+_## 4.2 Login_
+_**Description:** Current users can access their accounts securely._
 
-**Functional Requirements:**
-* Users can enter using a password plus email/username.
-* Dashboards for use with role-based redirection, either by doctor or by patient.
-* Passwords are encrypted.
+_**Functional Requirements:**_
+_* Users can enter using a password plus email/username._
+_* Dashboards for use with role-based redirection, either by doctor or by patient._
+_* Passwords are encrypted._
 
-## 4.3 Doctor Scheduling and Management
-**Description:** Doctors may set when they are free for scheduled meetings, so management knows.
+_## 4.3 Doctor Scheduling and Management_
+_**Description:** Doctors may set when they are free for scheduled meetings, so management knows._
 
-**Functional Requirements:**
-* Time slots that are available can be created by the doctors.
-* People can change slots or remove them.
-* Patient booking depends solely on available slots.
+_**Functional Requirements:**_
+_* Time slots that are available can be created by the doctors._
+_* People can change slots or remove them._
+_* Patient booking depends solely on available slots._
 
-## 4.4 Appointment Booking
-**Description:** Allows patients to schedule appointments with doctors.
+_## 4.4 Appointment Booking_
+_**Description:** Allows patients to schedule appointments with doctors._
 
-**Functional Requirements:**
-* Patients select doctors through name or specialty.
-* People see dates and times available when they request appointments.
-* Patients can cancel appointments.
+_**Functional Requirements:**_
+_* Patients select doctors through name or specialty._
+_* People see dates and times available when they request appointments._
+_* Patients can cancel appointments._
 
-## 4.5 Medical Records Management
-**Description:** Maintains and manages health-related data of patients.
+_## 4.5 Medical Records Management_
+_**Description:** Maintains and manages health-related data of patients._
 
-**Functional Requirements:**
-* Doctors input diagnoses and also input prescriptions and test results.
-* They can view patients' records, but they cannot modify them.
-* Stored securely, records can be downloaded as well.
-* A record of history is kept.
+_**Functional Requirements:**_
+_* Doctors input diagnoses and also input prescriptions and test results._
+_* They can view patients' records, but they cannot modify them._
+_* Stored securely, records can be downloaded as well._
+_* A record of history is kept._
 
-## 4.6 Room and Bed Allocation
-**Description:** Inpatients are assigned to hospital rooms in addition to beds.
+_## 4.6 Room and Bed Allocation_
+_**Description:** Inpatients are assigned to hospital rooms in addition to beds._
 
-**Functional Requirements:**
-* Rooms are assigned to patients depending on availability.
-* Records comprise the duration of stay and also the room type.
-* Rooms are released automatically upon their discharge.
+_**Functional Requirements:**_
+_* Rooms are assigned to patients depending on availability._
+_* Records comprise the duration of stay and also the room type._
+_* Rooms are released automatically upon their discharge._
 
-## 4.7 Emergency Case Handling
-**Description:** A form deals with the description of emergency requests.
+_## 4.7 Emergency Case Handling_
+_**Description:** A form deals with the description of emergency requests._
 
-**Functional Requirements:**
-* Patients can submit emergency forms with the required information.
-* Alerts reach doctors immediately. It is possible because of the system.
-* Timestamps are indicators of when forms get stored and then prioritized.
+_**Functional Requirements:**_
+_* Patients can submit emergency forms with the required information._
+_* Alerts reach doctors immediately. It is possible because of the system._
+_* Timestamps are indicators of when forms get stored and then prioritized._
 
-## 4.8 Feedback and Complaint Management
-**Description:** Patients can submit suggestions or complaints using this option.
+_## 4.8 Feedback and Complaint Management_
+_**Description:** Patients can submit suggestions or complaints using this option._
  
-**Functional Requirements:**
-* A form that patients can access is available. They can submit feedback or issues via it.
-* Doctors can view the complaints and address those complaints.
+_**Functional Requirements:**_
+_* A form that patients can access is available. They can submit feedback or issues via it._
+_* Doctors can view the complaints and address those complaints._
 
-## 4.9 Filtered Searching Process
-**Description:** System data is searchable by users. System data is also filterable by users.
+_## 4.9 Filtered Searching Process_
+_**Description:** System data is searchable by users. System data is also filterable by users._
 
-**Functional Requirements:**
-The availability is checked for you while you are filtering options like the doctor name and the specialty and the date.
+_**Functional Requirements:**_
+_The availability is checked for you while you are filtering options like the doctor name and the specialty and the date._
 
-## 4.10 Health History and Reports Access
-**Description:** Patients are given access that is for their full health records.
+_## 4.10 Health History and Reports Access_
+_**Description:** Patients are given access that is for their full health records._
 
-**Functional Requirements:**
-* Visits plus diagnoses are shown. This display is chronological.
-* Reports can be viewed and downloaded by the users.
-* Access is read-only for security.
-
-
-## 5. Other Nonfunctional Requirements
+_**Functional Requirements:**_
+_* Visits plus diagnoses are shown. This display is chronological._
+_* Reports can be viewed and downloaded by the users._
+_* Access is read-only for security._
 
 
-## 5.1 Performance Requirements
+_## 5. Other Nonfunctional Requirements_
 
-Real-time database updates
-Handle multiple users
 
-## 5.2 Safety Requirements
+_## 5.1 Performance Requirements_
 
-Rollback on failure to avoid data loss
+_Real-time database updates_
+_Handle multiple users_
 
-## 5.3 Security Requirements
+_## 5.2 Safety Requirements_
 
-User authentication
-Data encryption and access control
-Regular audits
+_Rollback on failure to avoid data loss_
 
-## 5.4 Software Quality Attributes
+_## 5.3 Security Requirements_
 
-**Availability:** 99.5% uptime
-**Usability:** Easy UI for all users
-**Maintainability:** Modular and documented code
-**Flexibility:** Easy to update
-**Robustness:** Handles errors gracefully
-**Correctness:** Accurate real-time results
-**Search Efficiency:** Fast filtering
+_User authentication_
+_Data encryption and access control_
+_Regular audits_
 
-## 5.5 Business Rules
+_## 5.4 Software Quality Attributes_
 
-Only registered users can access features
+_**Availability:** 99.5% uptime_
+_**Usability:** Easy UI for all users_
+_**Maintainability:** Modular and documented code_
+_**Flexibility:** Easy to update_
+_**Robustness:** Handles errors gracefully_
+_**Correctness:** Accurate real-time results_
+_**Search Efficiency:** Fast filtering_
 
-Role-based access: doctors vs patients
+_## 5.5 Business Rules_
 
-Appointments with available doctors only
-Read-only patient record access
-Emergency cases prioritized
-Complaints must come from registered users
-Search returns role-specific data only
+_Only registered users can access features_
+
+_Role-based access: doctors vs patients_
+
+_Appointments with available doctors only_
+_Read-only patient record access_
+_Emergency cases prioritized_
+_Complaints must come from registered users_
+_Search returns role-specific data only_
