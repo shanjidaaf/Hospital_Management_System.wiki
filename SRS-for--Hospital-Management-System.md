@@ -2,14 +2,15 @@
 
 ### 1.1 Purpose
 
-_This document describes the software requirements for the Hospital Management System (HMS), a stand-alone program designed to efficiently manage hospital operations including medical record processing, patient registration, doctor and appointment scheduling, and emergency care services._
+This document describes the software requirements for the Hospital Management System (HMS), a stand-alone program designed to efficiently manage hospital operations.This includes medical record processing, patient registration, doctor and appointment scheduling, and emergency care services. The latest version of the SRS covers all aspects of the system for both web and mobile platforms. [1][2]
 
 ### 1.2 Document Conventions
 
-_Bold font is used to highlight important information._
-_Features are listed with bullet points (-)._
-_Numbering follows IEEE SRS format (e.g., 2.1, 2.2)._
-_Technical terms are used consistently._
+* _Bold font is used to highlight important information, such as user roles and necessary modules._
+* _The features of the system are enumerated in bullet points (•)._
+* _Its numbering is based on the **IEEE SRS standard** (e.g., 2.1, 2.2).[1]_
+* _Technical terms are used consistently to avoid ambiguity._
+
 
 ### 1.3 Intended Audience and Reading Suggestions
 
@@ -38,67 +39,69 @@ _Dropbox for Developers: Link_
 
 ## 2. Overall Description
 
-### 2.1 Product Perspective
+## 2.1 Product Perspective
 
-**The Hospital Management System (HMS)** is a self-contained software application developed to
-streamline and automate key hospital operations such as patient data management, appointment
-scheduling, billing, and inventory control. It is designed to replace traditional manual processes,
-improve efficiency, reduce human error, and ensure better coordination among hospital
-departments
-### 2.2 Product Functions
+_HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory._
 
-The major functions of the HMS include:
-● Register
-● Login
-● Doctor Scheduling and Management
-● Appointment booking
-● Medical records management
-● Room and bed allocation management
-● Emergency care handling (form submission)
-● Feedback and complaint management
-● Filtered searching process
-● Health history and reports access (for patients)
+## 2.2 Product Functions
 
-###  2.3 User Classes and Characteristics_
+_Register_
 
-**Doctors: **Can view and update patient records, add prescriptions, view schedules, create available
-slots, cancel appointments. Moderate technical skills.
-**Patients:** Can access appointment booking and medical history, cancel already booked
-appointments General users, minimal technical knowledge.
-###  2.4 Operating Environment_
+_Login_
 
-**Hardware: **Desktop PCs (minimum Core i5, 8GB RAM), tablets, smartphones.
-**Operating Systems:** Windows 10/11, Android/iOS for mobile apps.
-**Browser Support:** Chrome, Firefox, Edge (latest versions).[3]
-**Database:** MySQL .[4]
+_Doctor Scheduling and Management_
 
-### 2.5 Design and Implementation Constraints_
-There will be two major constraints in developing this product:
-1. Making real-time updates to the database and allowing access at the same time.
-2. Number of users accessing the online database at the same time might affect database
-updation speed.
+_Appointment Booking_
 
-### 2.6 User Documentation_
+_Medical Records Management_
 
-The following user documentation components will be delivered along with the Hospital
-Management System (HMS)
-●** User Manual:** A comprehensive guide detailing how to use each module, including
-registration, appointment booking, medical record access, and more.
-● **Quick Start Guide:** A brief, user-friendly guide for new users to get started quickly with the
-main functions.
-● **Online Help System:** Context-sensitive help available within the application interface to
-guide users through features as they use them.
+_Room and Bed Allocation_
 
+_Emergency Care Handling_
 
-### 2.7 Assumptions and Dependencies_
+_Feedback and Complaint Management_
 
-● It is assumed that the hospital infrastructure includes reliable internet connectivity to
-support real-time updates and cloud database access.
-● The system assumes that external components like SQL databases work without critical
-bugs/[3][4][5]
-● Any change in regulatory policies (e.g., patient data protection laws) might affect system
-requirements and compliance modules.
+_Filtered Searching_
 
+_Health History and Report Access_
+
+_## 2.3 User Classes and Characteristics_
+
+_**Doctors:** moderate technical skills, manage appointments and records_
+
+_**Patients:** basic users, book and view appointments_
+
+_## 2.4 Operating Environment_
+
+_**Hardware:** Core i5, 8GB RAM+, mobile support_
+
+_**OS:** Windows 10/11, Android, iOS_
+
+_**Browsers:** Chrome, Firefox, Edge_
+
+_**Database:** MySQL_
+
+_## 2.5 Design and Implementation Constraints_
+
+_Real-time database access_
+
+_Simultaneous multi-user access may slow updates_
+
+_## 2.6 User Documentation_
+
+_User Manual_
+
+_Quick Start Guide_
+
+_Online Help System_
+
+_## 2.7 Assumptions and Dependencies_
+
+_Stable internet connection_
+
+_Reliable SQL/database functionality_
+
+_Regulatory changes may affect compliance_
 
 ## 3. External Interface Requirements
 
@@ -163,10 +166,12 @@ _If it is extended to online use, the use of secure communication ( HTTPS and en
 _will be recommended in data protection perspective (no browser-specific dependencies — the_
 _system is tested on common browsers such as Chrome and Firefox._
 
-_## 4. System Features_
+## 4. System Features
+
 _This chapter provides an overview of the core functionalities of the hospital management system, which are detailed here. Within every healthcare industry section, a unique feature is described as improving physician and patient productivity. Regarding system setup, administrator status is not required for intuitive user interaction. The features smoothly allow users to experience doing hospital-related tasks, starting from registering to accessing health reports. [1][2]_
 
-_## 4.1 Register_
+### 4.1 Register
+
 _**Description:** New users (patients and doctors) may create accounts._
 
 _**Functional Requirements:**_
@@ -175,7 +180,7 @@ _* Email verification or password verification activates accounts._
 _* At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient._
 _* There is a unique identifier for each account that exists._
 
-_## 4.2 Login_
+### 4.2 Login
 _**Description:** Current users can access their accounts securely._
 
 _**Functional Requirements:**_
@@ -183,7 +188,8 @@ _* Users can enter using a password plus email/username._
 _* Dashboards for use with role-based redirection, either by doctor or by patient._
 _* Passwords are encrypted._
 
-_## 4.3 Doctor Scheduling and Management_
+### 4.3 Doctor Scheduling and Management
+
 _**Description:** Doctors may set when they are free for scheduled meetings, so management knows._
 
 _**Functional Requirements:**_
