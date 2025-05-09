@@ -139,19 +139,19 @@ _No special hardware components are required beyond common office equipment._
 
 ### 3.3 Software Interfaces
 
-The system is developed using widely adopted web technologies and tools:
+_The system is developed using widely adopted web technologies and tools:_
 
-**Languages Used:** HTML, CSS, JavaScript
-**Database:** MySQL
-**Server Environment:** XAMPP
-**IDE:** Visual Studio Code
-**Platform Compatibility:** Windows 10/11
+* _**Languages Used:** HTML, CSS, JavaScript_
+* _**Database:** MySQL_
+* _**Server Environment:** XAMPP_
+* _**IDE:** Visual Studio Code_
+* _**Platform Compatibility:** Windows 10/11_
 
-The application interacts with the MySQL database to store and retrieve information such as doctor
-details, patient details, login, register, appointment records and reports. SQL queries are used to
-perform CRUD (Create, Read, Update, Delete) operations.
+_The application interacts with the MySQL database to store and retrieve information such as doctor_
+_details, patient details, login, register, appointment records and reports. SQL queries are used to_
+_perform CRUD (Create, Read, Update, Delete) operations._
 
-Although it's a standalone web-based application hosted on a local server via XAMPP, it can be extended in the future to connect with cloud services or APIs (e.g., for SMS/email notifications, online payments, or third-party lab results).
+_Although it's a standalone web-based application hosted on a local server via XAMPP, it can be extended in the future to connect with cloud services or APIs (e.g., for SMS/email notifications, online payments, or third-party lab results)._
 
 
 ### 3.4 Communications Interfaces
