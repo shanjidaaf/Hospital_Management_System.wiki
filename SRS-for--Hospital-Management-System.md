@@ -41,9 +41,13 @@ _Dropbox for Developers: Link_
 
 ### 2.1 Product Perspective
 
-_HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory._
-
+**The Hospital Management System (HMS)** is a self-contained software application developed to
+streamline and automate key hospital operations such as patient data management, appointment
+scheduling, billing, and inventory control. It is designed to replace traditional manual processes,
+improve efficiency, reduce human error, and ensure better coordination among hospital
+departments.
 ### 2.2 Product Functions
+The major functions of the HMS include:
 
 * _Register_
 
@@ -67,11 +71,12 @@ _HMS is a self-contained software to automate hospital operations such as patien
 
 ### 2.3 User Classes and Characteristics
 
-_**Doctors:** moderate technical skills, manage appointments and records_
+**Doctors:** Can view and update patient records, add prescriptions, view schedules, create available
+slots, cancel appointments. Moderate technical skills.
+**Patients:** Can access appointment booking and medical history, cancel already booked
+appointments General users, minimal technical knowledge.
 
-_**Patients:** basic users, book and view appointments_
-
-_## 2.4 Operating Environment_
+###  2.4 Operating Environment_
 
 _**Hardware:** Core i5, 8GB RAM+, mobile support_
 
@@ -81,27 +86,30 @@ _**Browsers:** Chrome, Firefox, Edge_
 
 _**Database:** MySQL_
 
-_## 2.5 Design and Implementation Constraints_
+###  2.5 Design and Implementation Constraints_
 
-_Real-time database access_
+There will be two major constraints in developing this product:
+1. Making real-time updates to the database and allowing access at the same time.
+2. Number of users accessing the online database at the same time might affect database
+updation speed.
+### 2.6 User Documentation_
 
-_Simultaneous multi-user access may slow updates_
+The following user documentation components will be delivered along with the Hospital
+Management System (HMS)
+*  User Manual: A comprehensive guide detailing how to use each module, including
+* registration, appointment booking, medical record access, and more.
+*  Quick Start Guide: A brief, user-friendly guide for new users to get started quickly with the
+* main functions.
+* Online Help System: Context-sensitive help available within the application interface to
+* guide users through features as they use them.
 
-_## 2.6 User Documentation_
 
-_User Manual_
-
-_Quick Start Guide_
-
-_Online Help System_
-
-_## 2.7 Assumptions and Dependencies_
-
-_Stable internet connection_
-
-_Reliable SQL/database functionality_
-
-_Regulatory changes may affect compliance_
+### 2.7 Assumptions and Dependencies_
+* It is assumed that the hospital infrastructure includes reliable internet connectivity to
+* support real-time updates and cloud database access.
+* The system assumes that external components like SQL databases work without critical
+* bugs/[3][4][5]
+* Any change in regulatory policies (e.g., patient data protection laws) might affect system requirements and compliance modules.
 
 ## 3. External Interface Requirements
 
