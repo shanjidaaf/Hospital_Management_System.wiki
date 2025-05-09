@@ -115,11 +115,12 @@ _All screens have other common interface elements (the logo header, search bars 
 
 _Some sample user interface components include:_
 
-_* Login screen with username and password fields_
+* _Login screen with username and password fields_
 * _Dashboard displaying daily reports and system stats_
 * _Patient Record Form with dropdowns, checkboxes, and calendar input_
 * _Appointment Booking Page with calendar view and doctor selection_
 * _Billing Page showing charges and payment summary in tabular form_
+
 _It 's responsive in that it will fit on screen sizes different from your monitor and will be usable on your desktops / laptops or tablets._
 
 
