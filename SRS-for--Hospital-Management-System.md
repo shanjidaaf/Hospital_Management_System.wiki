@@ -98,7 +98,7 @@ The following user documentation components will be delivered along with the Hos
 Management System (HMS)
 * **User Manual:** A comprehensive guide detailing how to use each module, including registration, appointment booking, medical record access, and 
       more.
-* **Quick Start Guide: **A brief, user-friendly guide for new users to get started quickly with the main functions.
+* **Quick Start Guide:** A brief, user-friendly guide for new users to get started quickly with the main functions.
 * **Online Help System:** Context-sensitive help available within the application interface to guide users through features as they use them.
 
 
