@@ -14,28 +14,45 @@ This document describes the software requirements for the Hospital Management Sy
 
 ### 1.3 Intended Audience and Reading Suggestions
 
-_**Developers:** for system design and planning._
+This document is intended for the following audiences:
 
-_**Project Managers:** to monitor progress._
-_Testers: to design test cases._
-_End Users: such as doctors and patients._
-_Documentation Authors: to write manuals._
 
-_Start with Sections 1 & 2 for context, then review the rest._
+**Developers: **To understand and carefully plan the system's essential elements.
+
+**Project managers: ** are in charge of monitoring the project's progress and ensuring that all specifications are fulfilled.
+
+**Testers :** are in charge of developing and executing appropriate test cases that comply with the specifications of the system.
+
+**End users:** (for example, physicians and patients) Find out more about the system's expected features and capabilities.
+
+**Documentation Authors:** To provide user guides and training materials in accordance with the specifications of the system.
+
+It is advised that you read Parts 1 (Introduction) and 2 (Overall Description) before diving into the functional and non-functional demands in the following sections.[1]
 
 ### 1.4 Product Scope
 
-_Automates hospital tasks (appointments, records, emergencies, data tracking)_
-_Improves communication, reduces human error_
-_Designed for both web and mobile platforms_
+The Hospital Management System (HMS) was created to automate and streamline vital hospital operations, including scheduling appointments and doctors, storing medical records, responding to emergencies, and tracking hospital data. Its main objectives are to:
+
+
+* Get rid of paper-based manual processes.
+
+* Improve departmental communication
+
+* Boost hospital operations' overall effectiveness
+
+* Minimize the possibility of human mistake
+
+Because it is made to work on both mobile and internet platforms, this technology is crucial to the digital revolution in contemporary healthcare.[2]
+
 
 ### 1.5 References
 
-_IEEE Std 830-1998: Link_
-_OpenMRS: Link_
-_MySQL: Link_
-_Google Wallet API: Link_
-_Dropbox for Developers: Link_
+* [1] IEEE, IEEE Recommended Practice for Software Requirements Specifications, IEEE Std 830-1998, Oct. 1998. [Online]. Available:[ https://ieeexplore.ieee.org/document/720574](https://ieeexplore.ieee.org/document/720574)
+* [2] OpenMRS, “OpenMRS - Open Source Medical Record System,” [Online]. Available:[ https://openmrs.org](https://openmrs.org/). [Accessed: May 5, 2025].
+* [3] MySQL, "MySQL 8.0 Reference Manual," Oracle, 2024. [Online]. Available:[ https://dev.mysql.com/doc/refman/8.0/en/](https://dev.mysql.com/doc/refman/8.0/en/)
+* [4] Google Wallet, "Google Wallet API Overview," Google Developers, 2024. [Online]. Available: https://developers.google.com/wallet
+* [5] Dropbox, "Dropbox for Developers," Dropbox Inc., 2024. [Online]. Available: https://www.dropbox.com/developers
+* [6] S. B. Choi and H. J. Kim, "Enhancing system availability with cloud computing for healthcare applications," IEEE Transactions on Cloud Computing, vol. 9, no. 1, pp. 154-161, Jan.-Mar. 2021. doi: 10.1109/TCC.2020.2974630
 
 ## 2. Overall Description
 
