@@ -275,41 +275,75 @@ _**Functional Requirements:**_
 * _Access is read-only for security._
 
 
-_## 5. Other Nonfunctional Requirements_
+## 5. Other Nonfunctional Requirements
 
-_## 5.1 Performance Requirements_
+### 5.1 Performance Requirements_
+The primary performance requirement is speed of internet network so that updates to database done
+elsewhere are accessible in real time. In case of large number of users accessing the database at
+once, the speed at which updates are refreshed might go down due to traffic.
 
-_Real-time database updates_
-_Handle multiple users_
+### 5.2 Safety Requirements
+This project does not involve direct physical safety risks. However, in case of system or device
+failures, the data flow is safely halted and rolled back to a secure previous state to prevent data
+corruption or compromise.
 
-_## 5.2 Safety Requirements_
+### 5.3 Security Requirements
+The system shall ensure secure access through user authentication, requiring valid usernames and
+passwords for all roles (admin, doctor, patient). User data, including medical records and personal
+information, must be encrypted and accessible only to authorized users based on their roles. The
+system shall follow standard data protection policies to prevent unauthorized access, modification,
+or leakage of sensitive information. Regular security audits and access logs shall be maintained to
+ensure compliance and traceability.
 
-_Rollback on failure to avoid data loss_
+### 5.4 Software Quality Attributes
 
-_## 5.3 Security Requirements_
-
-_User authentication_
-_Data encryption and access control_
-_Regular audits_
-
-_## 5.4 Software Quality Attributes_
-
-_**Availability:** 99.5% uptime_
-_**Usability:** Easy UI for all users_
-_**Maintainability:** Modular and documented code_
-_**Flexibility:** Easy to update_
-_**Robustness:** Handles errors gracefully_
-_**Correctness:** Accurate real-time results_
-_**Search Efficiency:** Fast filtering_
-
-_## 5.5 Business Rules_
-
-_Only registered users can access features_
-
-_Role-based access: doctors vs patients_
-
-_Appointments with available doctors only_
-_Read-only patient record access_
-_Emergency cases prioritized_
-_Complaints must come from registered users_
-_Search returns role-specific data only_
+**a) Availability:**
+● The system shall be available 99.5% of the time to ensure continuous access for patients and
+hospital staff.
+**b) Usability:**
+● The user interface shall be simple, intuitive, and designed to minimize the learning
+curve for users (patients, doctors, and staff).
+**c) Maintainability:**
+● The system codebase shall be modular and well-documented to support easy bug fixes and
+feature enhancements.
+● Changes to one module (e.g., Feedback Management) should not affect unrelated modules
+(e.g., Room Allocation).
+**d) Fexibility:**
+● Application is easily modifiable by developer to maintain and update with changing
+environment.
+**e) Robustness:**
+● The system shall handle invalid inputs gracefully and provide meaningful error messages.
+● Emergency features (e.g., form-based emergency care requests) shall operate under degraded
+conditions (e.g., partial database unavailability).
+**f) Correctness:**
+● All functionalities such as appointment scheduling, patient registration, and report access
+must produce accurate results based on real-time data and constraints (e.g., no double
+booking of doctors)
+**g) Search Efficiency:**
+● The system must allow users to filter and view specific attributes (e.g., "usability,"
+"reliability") based on criteria like priority or role relevance, while hiding irrelevant details
+for streamlined review.
+### 5.5 Business Rules
+**a) User Roles and Access Control:**
+● Only registered users (doctors, patients, and admins) can log in to the system.
+● Doctors can access and update medical records, manage appointments, and view the doctor
+master table.
+● Patients can book appointments, access their health history and reports, and submit
+feedback or complaints.
+**b)Registration and Management:**
+● All users must register before accessing system features.
+● Patient registration includes room and bed allocation as part of the admission process.
+**c)Appointment and Scheduling:**
+● Appointments can only be scheduled with doctors available in the Doctor Master Table.
+● Time slots must not overlap and should reflect real-time availability.
+**d)Medical Records Handling:**
+● Only authorized doctors can update patient medical records.
+● Patients can view but not modify their health records and reports.
+**e)Emergency Case Handling:**
+● Emergency cases are prioritized and must be submitted via a special emergency form.
+**f)Complaint and Feedback Submission:**
+● Feedback and complaints must be tied to a registered patient account and are submitted via
+a structured form.
+**g)Data Integrity and Search:**
+● Filtered search must return accurate, role-specific data (e.g., a patient sees their own
+records only)
