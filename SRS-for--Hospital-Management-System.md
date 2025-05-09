@@ -197,7 +197,7 @@ _**Functional Requirements:**_
 * _People can change slots or remove them._
 * _Patient booking depends solely on available slots._
 
-_## 4.4 Appointment Booking_
+### 4.4 Appointment Booking
 _**Description:** Allows patients to schedule appointments with doctors._
 
 _**Functional Requirements:**_
@@ -205,7 +205,7 @@ _**Functional Requirements:**_
 * _People see dates and times available when they request appointments._
 * _Patients can cancel appointments._
 
-_## 4.5 Medical Records Management_
+### 4.5 Medical Records Management
 _**Description:** Maintains and manages health-related data of patients._
 
 _**Functional Requirements:**_
@@ -214,7 +214,7 @@ _**Functional Requirements:**_
 * _Stored securely, records can be downloaded as well._
 * _A record of history is kept._
 
-_## 4.6 Room and Bed Allocation_
+### 4.6 Room and Bed Allocation
 _**Description:** Inpatients are assigned to hospital rooms in addition to beds._
 
 _**Functional Requirements:**_
@@ -222,7 +222,7 @@ _**Functional Requirements:**_
 * _Records comprise the duration of stay and also the room type._
 * _Rooms are released automatically upon their discharge._
 
-_## 4.7 Emergency Case Handling_
+### 4.7 Emergency Case Handling
 _**Description:** A form deals with the description of emergency requests._
 
 _**Functional Requirements:**_
@@ -230,20 +230,20 @@ _**Functional Requirements:**_
 * _Alerts reach doctors immediately. It is possible because of the system._
 * _Timestamps are indicators of when forms get stored and then prioritized._
 
-_## 4.8 Feedback and Complaint Management_
+### 4.8 Feedback and Complaint Management
 _**Description:** Patients can submit suggestions or complaints using this option._
  
 _**Functional Requirements:**_
 * _A form that patients can access is available. They can submit feedback or issues via it._
 * _Doctors can view the complaints and address those complaints._
 
-_## 4.9 Filtered Searching Process_
+### 4.9 Filtered Searching Process
 _**Description:** System data is searchable by users. System data is also filterable by users._
 
 _**Functional Requirements:**_
 _The availability is checked for you while you are filtering options like the doctor name and the specialty and the date._
 
-_## 4.10 Health History and Reports Access_
+### 4.10 Health History and Reports Access
 _**Description:** Patients are given access that is for their full health records._
 
 _**Functional Requirements:**_
@@ -253,7 +253,6 @@ _**Functional Requirements:**_
 
 
 _## 5. Other Nonfunctional Requirements_
-
 
 _## 5.1 Performance Requirements_
 
