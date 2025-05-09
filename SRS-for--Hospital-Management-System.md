@@ -17,11 +17,11 @@ This document describes the software requirements for the Hospital Management Sy
 This document is intended for the following audiences:
 
 
-**Developers: **To understand and carefully plan the system's essential elements.
+**Developers:** To understand and carefully plan the system's essential elements.
 
 **Project managers: ** are in charge of monitoring the project's progress and ensuring that all specifications are fulfilled.
 
-**Testers :** are in charge of developing and executing appropriate test cases that comply with the specifications of the system.
+**Testers: **are in charge of developing and executing appropriate test cases that comply with the specifications of the system.
 
 **End users:** (for example, physicians and patients) Find out more about the system's expected features and capabilities.
 
