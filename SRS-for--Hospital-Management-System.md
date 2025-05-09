@@ -175,67 +175,67 @@ _This chapter provides an overview of the core functionalities of the hospital m
 _**Description:** New users (patients and doctors) may create accounts._
 
 _**Functional Requirements:**_
-_* Name, email, phone, as well as password, enable user registration._
-_* Email verification or password verification activates accounts._
-_* At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient._
-_* There is a unique identifier for each account that exists._
+* _Name, email, phone, as well as password, enable user registration._
+* _Email verification or password verification activates accounts._
+* _At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient._
+* _There is a unique identifier for each account that exists._
 
 ### 4.2 Login
 _**Description:** Current users can access their accounts securely._
 
 _**Functional Requirements:**_
-_* Users can enter using a password plus email/username._
-_* Dashboards for use with role-based redirection, either by doctor or by patient._
-_* Passwords are encrypted._
+* _Users can enter using a password plus email/username._
+* _Dashboards for use with role-based redirection, either by doctor or by patient._
+* _Passwords are encrypted._
 
 ### 4.3 Doctor Scheduling and Management
 
 _**Description:** Doctors may set when they are free for scheduled meetings, so management knows._
 
 _**Functional Requirements:**_
-_* Time slots that are available can be created by the doctors._
-_* People can change slots or remove them._
-_* Patient booking depends solely on available slots._
+* _Time slots that are available can be created by the doctors._
+* _People can change slots or remove them._
+* _Patient booking depends solely on available slots._
 
 _## 4.4 Appointment Booking_
 _**Description:** Allows patients to schedule appointments with doctors._
 
 _**Functional Requirements:**_
-_* Patients select doctors through name or specialty._
-_* People see dates and times available when they request appointments._
-_* Patients can cancel appointments._
+* _Patients select doctors through name or specialty._
+* _People see dates and times available when they request appointments._
+* _Patients can cancel appointments._
 
 _## 4.5 Medical Records Management_
 _**Description:** Maintains and manages health-related data of patients._
 
 _**Functional Requirements:**_
-_* Doctors input diagnoses and also input prescriptions and test results._
-_* They can view patients' records, but they cannot modify them._
-_* Stored securely, records can be downloaded as well._
-_* A record of history is kept._
+* _Doctors input diagnoses and also input prescriptions and test results._
+* _They can view patients' records, but they cannot modify them._
+* _Stored securely, records can be downloaded as well._
+* _A record of history is kept._
 
 _## 4.6 Room and Bed Allocation_
 _**Description:** Inpatients are assigned to hospital rooms in addition to beds._
 
 _**Functional Requirements:**_
-_* Rooms are assigned to patients depending on availability._
-_* Records comprise the duration of stay and also the room type._
-_* Rooms are released automatically upon their discharge._
+* _Rooms are assigned to patients depending on availability._
+* _Records comprise the duration of stay and also the room type._
+* _Rooms are released automatically upon their discharge._
 
 _## 4.7 Emergency Case Handling_
 _**Description:** A form deals with the description of emergency requests._
 
 _**Functional Requirements:**_
-_* Patients can submit emergency forms with the required information._
-_* Alerts reach doctors immediately. It is possible because of the system._
-_* Timestamps are indicators of when forms get stored and then prioritized._
+* _Patients can submit emergency forms with the required information._
+* _Alerts reach doctors immediately. It is possible because of the system._
+* _Timestamps are indicators of when forms get stored and then prioritized._
 
 _## 4.8 Feedback and Complaint Management_
 _**Description:** Patients can submit suggestions or complaints using this option._
  
 _**Functional Requirements:**_
-_* A form that patients can access is available. They can submit feedback or issues via it._
-_* Doctors can view the complaints and address those complaints._
+* _A form that patients can access is available. They can submit feedback or issues via it._
+* _Doctors can view the complaints and address those complaints._
 
 _## 4.9 Filtered Searching Process_
 _**Description:** System data is searchable by users. System data is also filterable by users._
@@ -247,9 +247,9 @@ _## 4.10 Health History and Reports Access_
 _**Description:** Patients are given access that is for their full health records._
 
 _**Functional Requirements:**_
-_* Visits plus diagnoses are shown. This display is chronological._
-_* Reports can be viewed and downloaded by the users._
-_* Access is read-only for security._
+* _Visits plus diagnoses are shown. This display is chronological._
+* _Reports can be viewed and downloaded by the users._
+* _Access is read-only for security._
 
 
 _## 5. Other Nonfunctional Requirements_
