@@ -136,39 +136,49 @@ HTTP/HTTPS
 Optional FTP for remote updates
 
 ## 4. System Features
-
+This chapter provides an overview of the core functionalities of the hospital management system, which are detailed here. Within every healthcare industry section, a unique feature is described as improving physician and patient productivity. Regarding system setup, administrator status is not required for intuitive user interaction. The features smoothly allow users to experience doing hospital-related tasks, starting from registering to accessing health reports. [1][2]
 
 ## 4.1 Register
+**Description:** New users (patients and doctors) may create accounts.
 
-Patients/doctors create accounts
-
-Role selection and email verification
+**Functional Requirements:**
+* Name, email, phone, as well as password, enable user registration.
+* Email verification or password verification activates accounts.
+* At registration time users are able to choose just what their role will be. The role can be as a doctor or as a patient.
+* There is a unique identifier for each account that exists.
 
 ## 4.2 Login
+**Description:** Current users can access their accounts securely.
 
-Secure login with role-based redirection
-
-Encrypted passwords
+**Functional Requirements:**
+* Users can enter using a password plus email/username.
+* Dashboards for use with role-based redirection, either by doctor or by patient.
+* Passwords are encrypted.
 
 ## 4.3 Doctor Scheduling and Management
+**Description:** Doctors may set when they are free for scheduled meetings, so management knows.
 
-Doctors create/edit available time slots
-
-Slots are used for patient bookings
+**Functional Requirements:**
+* Time slots that are available can be created by the doctors.
+* People can change slots or remove them.
+* Patient booking depends solely on available slots.
 
 ## 4.4 Appointment Booking
+**Description:** Allows patients to schedule appointments with doctors.
 
-Patients book by doctor or specialty
-
-Cancel/reschedule options available
+**Functional Requirements:**
+* Patients select doctors through name or specialty.
+* People see dates and times available when they request appointments.
+* Patients can cancel appointments.
 
 ## 4.5 Medical Records Management
+**Description:** Maintains and manages health-related data of patients.
 
-Doctors add diagnoses, test results
-
-Read-only access for patients
-
-History tracking
+**Functional Requirements:**
+* Doctors input diagnoses and also input prescriptions and test results.
+* They can view patients' records, but they cannot modify them.
+* Stored securely, records can be downloaded as well.
+* A record of history is kept.
 
 ## 4.6 Room and Bed Allocation
 
