@@ -107,33 +107,64 @@ Regulatory changes may affect compliance
 ## 3. External Interface Requirements
 
 
-## 3.1 User Interfaces
+### 3.1 User Interfaces
 
-Login, Dashboard, Patient Forms, Appointment Page, Billing Page
+_The user-friendly graphical interface of the Hospital Management System will make it easy for all users (patients, doctors, admin staff) and everyone: standard iconography, appropriately named navigation buttons (Home, Doctor, Patient, Appointments etc. ) as well as tooltips that make it easier for the user for guidance._
 
-Responsive design
+_All screens have other common interface elements (the logo header, search bars and a easy to use navigation sidebar); standard buttons such as Submit, Cancel, Back, Help and everything else that’s provided on the screen are found consistently on related screens. Error messages are displayed in pop-up alerts and the directions provided are clearly described. For over time, the font styles and colors are chosen to be visually appealing and easy to read._
 
-Consistent layout and error messages
+_Some sample user interface components include:_
 
-## 3.2 Hardware Interfaces
+_* Login screen with username and password fields_
+* _Dashboard displaying daily reports and system stats_
+* _Patient Record Form with dropdowns, checkboxes, and calendar input_
+* _Appointment Booking Page with calendar view and doctor selection_
+* _Billing Page showing charges and payment summary in tabular form_
+_It 's responsive in that it will fit on screen sizes different from your monitor and will be usable on your desktops / laptops or tablets._
 
-Windows 10/11, i3+, 2GB+ RAM, 1024x768 screen, keyboard, mouse
 
-## 3.3 Software Interfaces
+### 3.2 Hardware Interfaces
 
-Languages: HTML, CSS, JS
+_This system is intended to run on general-purpose computing devices such as:_
 
-DB: MySQL
+* _**Operating System:** Windows 10 or Windows 11_
+* _**Processor:** Intel Core i3 or above (1.7 GHz minimum speed recommended)_
+* _**RAM:** Minimum 2 GB (4 GB or more recommended for smooth performance)_
+* _**Storage:** At least 500 MB of free disk space for application and local database files_
+* _**Input Devices:** Keyboard and mouse/touchpad_
+* _**Display:** Any standard monitor with 1024x768 resolution or higher_
 
-Server: XAMPP
+_No special hardware components are required beyond common office equipment._
 
-IDE: VS Code
 
-## 3.4 Communications Interfaces
+### 3.3 Software Interfaces
 
-HTTP/HTTPS
+The system is developed using widely adopted web technologies and tools:
 
-Optional FTP for remote updates
+**Languages Used:** HTML, CSS, JavaScript
+**Database:** MySQL
+**Server Environment:** XAMPP
+**IDE:** Visual Studio Code
+**Platform Compatibility:** Windows 10/11
+
+The application interacts with the MySQL database to store and retrieve information such as doctor
+details, patient details, login, register, appointment records and reports. SQL queries are used to
+perform CRUD (Create, Read, Update, Delete) operations.
+
+Although it's a standalone web-based application hosted on a local server via XAMPP, it can be extended in the future to connect with cloud services or APIs (e.g., for SMS/email notifications, online payments, or third-party lab results).
+
+
+### 3.4 Communications Interfaces
+
+_Since the system is running on a local server set-up (using XAMPP), communication is almost exclusively on the local machine or network. It is compatible with standard internet protocols such as:_
+
+_**HTTP/HTTPS:** For accessing the application via a browser_
+_**FTP **(optional: backups / updates): Uploading files to / from remote servers (if required in future_
+_updates)_
+
+_If it is extended to online use, the use of secure communication ( HTTPS and encrypted connections)_
+_will be recommended in data protection perspective (no browser-specific dependencies — the_
+_system is tested on common browsers such as Chrome and Firefox._
 
 ## 4. System Features
 This chapter provides an overview of the core functionalities of the hospital management system, which are detailed here. Within every healthcare industry section, a unique feature is described as improving physician and patient productivity. Regarding system setup, administrator status is not required for intuitive user interaction. The features smoothly allow users to experience doing hospital-related tasks, starting from registering to accessing health reports. [1][2]
