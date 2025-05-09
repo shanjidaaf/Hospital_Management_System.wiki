@@ -181,28 +181,42 @@ This chapter provides an overview of the core functionalities of the hospital ma
 * A record of history is kept.
 
 ## 4.6 Room and Bed Allocation
+**Description:** Inpatients are assigned to hospital rooms in addition to beds.
 
-Automated room assignment and release
+**Functional Requirements:**
+* Rooms are assigned to patients depending on availability.
+* Records comprise the duration of stay and also the room type.
+* Rooms are released automatically upon their discharge.
 
 ## 4.7 Emergency Case Handling
+**Description:** A form deals with the description of emergency requests.
 
-Submit emergency form
-Alerts to doctors
-Timestamp tracking
+**Functional Requirements:**
+* Patients can submit emergency forms with the required information.
+* Alerts reach doctors immediately. It is possible because of the system.
+* Timestamps are indicators of when forms get stored and then prioritized.
 
 ## 4.8 Feedback and Complaint Management
-
-Patients submit feedback via form
-Doctors can review and respond
+**Description:** Patients can submit suggestions or complaints using this option.
+ 
+**Functional Requirements:**
+* A form that patients can access is available. They can submit feedback or issues via it.
+* Doctors can view the complaints and address those complaints.
 
 ## 4.9 Filtered Searching Process
+**Description:** System data is searchable by users. System data is also filterable by users.
 
-Search by doctor, specialty, date
+**Functional Requirements:**
+The availability is checked for you while you are filtering options like the doctor name and the specialty and the date.
 
 ## 4.10 Health History and Reports Access
+**Description:** Patients are given access that is for their full health records.
 
-View/download medical history
-Read-only access for security
+**Functional Requirements:**
+* Visits plus diagnoses are shown. This display is chronological.
+* Reports can be viewed and downloaded by the users.
+* Access is read-only for security.
+
 
 ## 5. Other Nonfunctional Requirements
 
