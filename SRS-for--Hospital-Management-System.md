@@ -39,33 +39,33 @@ _Dropbox for Developers: Link_
 
 ## 2. Overall Description
 
-## 2.1 Product Perspective
+### 2.1 Product Perspective
 
 _HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory._
 
-## 2.2 Product Functions
+### 2.2 Product Functions
 
-_Register_
+* _Register_
 
-_Login_
+* _Login_
 
-_Doctor Scheduling and Management_
+* _Doctor Scheduling and Management_
 
-_Appointment Booking_
+* _Appointment Booking_
 
-_Medical Records Management_
+* _Medical Records Management_
 
-_Room and Bed Allocation_
+* _Room and Bed Allocation_
 
-_Emergency Care Handling_
+* _Emergency Care Handling_
 
-_Feedback and Complaint Management_
+* _Feedback and Complaint Management_
 
-_Filtered Searching_
+* _Filtered Searching_
 
-_Health History and Report Access_
+* _Health History and Report Access_
 
-_## 2.3 User Classes and Characteristics_
+### 2.3 User Classes and Characteristics
 
 _**Doctors:** moderate technical skills, manage appointments and records_
 
