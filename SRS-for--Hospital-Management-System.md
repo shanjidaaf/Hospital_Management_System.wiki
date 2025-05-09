@@ -1,17 +1,17 @@
-_## 1. Introduction_
+## 1. Introduction
 
-### _1.1 Purpose_
+### 1.1 Purpose
 
 _This document describes the software requirements for the Hospital Management System (HMS), a stand-alone program designed to efficiently manage hospital operations including medical record processing, patient registration, doctor and appointment scheduling, and emergency care services._
 
-### _1.2 Document Conventions_
+### 1.2 Document Conventions
 
 _Bold font is used to highlight important information._
 _Features are listed with bullet points (-)._
 _Numbering follows IEEE SRS format (e.g., 2.1, 2.2)._
 _Technical terms are used consistently._
 
-### _1.3 Intended Audience and Reading Suggestions_
+### 1.3 Intended Audience and Reading Suggestions
 
 _**Developers:** for system design and planning._
 
@@ -22,13 +22,13 @@ _Documentation Authors: to write manuals._
 
 _Start with Sections 1 & 2 for context, then review the rest._
 
-### _1.4 Product Scope_
+### 1.4 Product Scope
 
 _Automates hospital tasks (appointments, records, emergencies, data tracking)_
 _Improves communication, reduces human error_
 _Designed for both web and mobile platforms_
 
-### _1.5 References_
+### 1.5 References
 
 _IEEE Std 830-1998: Link_
 _OpenMRS: Link_
@@ -36,14 +36,13 @@ _MySQL: Link_
 _Google Wallet API: Link_
 _Dropbox for Developers: Link_
 
-_## 2. Overall Description_
+## 2. Overall Description
 
-
-_## 2.1 Product Perspective_
+## 2.1 Product Perspective
 
 _HMS is a self-contained software to automate hospital operations such as patient data, appointments, billing, and inventory._
 
-_## 2.2 Product Functions_
+## 2.2 Product Functions
 
 _Register_
 
